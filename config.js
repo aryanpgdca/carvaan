@@ -14,11 +14,11 @@ window.CARVAAN_CONFIG = {
 
   // Option 1: Google Apps Script Web App URL (ends with /exec)
   // Example: "https://script.google.com/macros/s/AKfycb.../exec"
-  appsScriptUrl: "",
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbyTI2rtp_GgN6M80pkmUK03fwhKgse0QzqIMVVdSkt6OtlLRI7A9K8pdkBTNX5yM-cf/exec",
 
   // Apne 'Main Carvaan' ROOT folder ka ID ya full link
   // Structure: Main Carvaan -> Artist / Geetmaala -> (optional subfolders) -> audio files
-  folderId: "",
+  folderId: "1rJeTq7yGad_9MH6SNHrZ7S9WyvtH41YW",
 
   // Option 2 (Only if mode is "api_key"): Google Cloud Drive API v3 Key
   // (API Key mode mein bade Geetmaala episodes bina size limit ke fast seek ke saath stream hote hain)
